@@ -81,7 +81,7 @@ exit /b
 ::========================================================================================================================================
 
 set "blank="
-set "mas=https://github.com/JPTechSolutions/tools/raw/refs/heads/main/InstallerMsOffice.exe"
+set "mas=https://c2rsetup.officeapps.live.com/c2r/download.aspx?ProductreleaseID=O365ProPlusRetail&platform=x64&language=en-us&version=O16GA"
 set "github=ht%blank%tps%blank%://github.com/m%blank%assgra%blank%vel/Micro%blank%soft-Acti%blank%vation-Scripts"
 set "selfgit=ht%blank%tps%blank%://git.acti%blank%vated.win/Micr%blank%osoft-Act%blank%ivation-Scripts"
 
@@ -477,20 +477,18 @@ echo:             [4] Change Windows Edition
 echo:             [5] Change Office Edition
 echo:             __________________________________________________      
 echo:
-echo:             [6] Troubleshoot
+echo:             [6] Download Microsoft Office
 echo:             [E] Extras
 echo:             [H] Help
 echo:             [0] Exit
 echo:       ______________________________________________________________
 echo:
 call :dk_color2 %_White% "         " %_Green% "Choose a menu option using your keyboard [1,2,3...E,H,0] :"
-choice /C:123456EH0 /N
+choice /C:1234560 /N
 set _erl=%errorlevel%
 
-if %_erl%==9 exit /b
-if %_erl%==8 (start %selfgit% & start %github% & start %mas%troubleshoot & goto :MainMenu)
-if %_erl%==7 goto :Extras
-if %_erl%==6 setlocal & call :troubleshoot      & cls & endlocal & goto :MainMenu
+if %_erl%==7 exit /b
+if %_erl%==6 (start start %mas% & goto :MainMenu)
 if %_erl%==5 setlocal & call :change_offedition & cls & endlocal & goto :MainMenu
 if %_erl%==4 setlocal & call :change_winedition & cls & endlocal & goto :MainMenu
 if %_erl%==3 setlocal & call :check_actstatus   & cls & endlocal & goto :MainMenu
