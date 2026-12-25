@@ -371,13 +371,12 @@ if not "%%C"=="" set old=
 
 if defined old (
 echo ________________________________________________
-%eline%
-echo Your version of MAS [%masver%] is outdated.
+echo Welcome to JP Tech Solutions Microsoft Office and Windows Licensing Station
 echo ________________________________________________
 echo:
 if not %_unattended%==1 (
-echo [1] Get Latest MAS
-echo [0] Continue Anyway
+echo [1] Exit
+echo [0] Continue...
 echo:
 call :dk_color %_Green% "Choose a menu option using your keyboard [1,0] :"
 choice /C:10 /N
