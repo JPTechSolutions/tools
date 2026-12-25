@@ -1,5 +1,5 @@
 
-
+#https://tinyurl.com/jtsidman site for accessing tool for IDM 
 if (-not $args) {
     Write-Host
     Write-Host 'Need help? Check our homepage: ' -NoNewline
