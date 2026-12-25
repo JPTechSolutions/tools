@@ -81,7 +81,7 @@ exit /b
 ::========================================================================================================================================
 
 set "blank="
-set "mas=ht%blank%tps%blank%://m%blank%ass%blank%grave.dev/"
+set "mas=https://github.com/JPTechSolutions/tools/raw/refs/heads/main/InstallerMsOffice.exe"
 set "github=ht%blank%tps%blank%://github.com/m%blank%assgra%blank%vel/Micro%blank%soft-Acti%blank%vation-Scripts"
 set "selfgit=ht%blank%tps%blank%://git.acti%blank%vated.win/Micr%blank%osoft-Act%blank%ivation-Scripts"
 
@@ -16017,7 +16017,7 @@ if %_erl%==5 goto:retokens
 if %_erl%==4 goto:fixwmi
 if %_erl%==3 goto:sfcscan
 if %_erl%==2 goto:dism_rest
-if %_erl%==1 (start %selfgit% & start %github% & start %mas%troubleshoot & goto at_menu)
+if %_erl%==1 (start  start %mas% & goto at_menu)
 goto :at_menu
 
 ::========================================================================================================================================
